@@ -1,0 +1,7 @@
+# Local Claude tooling / session memory — not for the remote
+.remember/
+
+# OS
+.DS_Store
+
+# Java/Spring build output and IDE files are added as a learning step in Chapter 0
